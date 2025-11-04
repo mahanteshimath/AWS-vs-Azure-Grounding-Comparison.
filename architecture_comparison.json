@@ -1,0 +1,86 @@
+{
+  "AWS Nova Web Grounding": {
+    "Architecture": {
+      "Service Layer": "Amazon Bedrock",
+      "Model Integration": "Built-in tool for Nova models",
+      "API Access": "Bedrock Converse API with toolConfig",
+      "Authentication": "AWS IAM roles, API keys",
+      "Data Flow": "User query \u2192 Nova model \u2192 Auto-invoke web grounding \u2192 Retrieve web data \u2192 Generate response with citations"
+    },
+    "Implementation Steps": [
+      "1. Create Bedrock client with AWS SDK",
+      "2. Prepare conversation with user query",
+      "3. Configure toolConfig with 'nova_grounding' system tool",
+      "4. Call converse API with model ID and tool configuration",
+      "5. Process response with citations and reasoning traces"
+    ],
+    "Code Sample Structure": {
+      "Language": "Python (Boto3)",
+      "Key Components": [
+        "boto3.Session()",
+        "bedrock-runtime client",
+        "toolConfig with systemTool",
+        "converse() API call"
+      ],
+      "Tool Configuration": "toolConfig={'tools':[{'systemTool': {'name': 'nova_grounding'}}]}"
+    },
+    "Response Structure": {
+      "Contains": [
+        "Model reasoning traces",
+        "Citations with URLs",
+        "Search queries used",
+        "Final text response",
+        "Hidden intermediate content [HIDDEN]"
+      ],
+      "Citation Format": "Embedded in response with source URLs"
+    },
+    "Performance": {
+      "Latency": "Low - direct integration",
+      "Token Usage": "Input tokens + output tokens + grounding overhead",
+      "Caching": "5-minute prompt caching available for repeated context"
+    }
+  },
+  "Azure Grounding with Bing Search": {
+    "Architecture": {
+      "Service Layer": "Azure AI Foundry Agent Service",
+      "Model Integration": "Tool for Azure OpenAI models via Agents",
+      "API Access": "Azure AI Projects SDK / REST API",
+      "Authentication": "Azure Entra ID, DefaultAzureCredential",
+      "Data Flow": "User query \u2192 AI Agent decides \u2192 Call Bing tool \u2192 Process results through model \u2192 Generate response"
+    },
+    "Implementation Steps": [
+      "1. Create Grounding with Bing Search resource in Azure Portal",
+      "2. Create Azure AI Foundry project",
+      "3. Create connection to Bing resource in project",
+      "4. Create AI Agent with Bing grounding tool",
+      "5. Create thread and add user messages",
+      "6. Run agent and stream responses"
+    ],
+    "Code Sample Structure": {
+      "Language": "Python / C# / REST",
+      "Key Components": [
+        "AIProjectClient",
+        "BingGroundingTool",
+        "Agent creation with tools",
+        "Thread and message management",
+        "Run streaming"
+      ],
+      "Tool Configuration": "BingGroundingToolDefinition with connection_id and search parameters"
+    },
+    "Response Structure": {
+      "Contains": [
+        "Agent-processed response",
+        "Citations with publisher links",
+        "Bing query link (for regular search)",
+        "Thread messages",
+        "Tool call details in run steps"
+      ],
+      "Citation Format": "Must display citations per Use and Display Requirements"
+    },
+    "Performance": {
+      "Latency": "Higher - multi-step agent processing",
+      "Token Usage": "Separate Bing transaction + model tokens",
+      "Caching": "Standard Azure OpenAI caching"
+    }
+  }
+}

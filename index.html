@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Nova Web Grounding vs Azure Grounding Search - Complete Comparison 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Sticky Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <strong>AWS vs Azure</strong> Grounding Comparison
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#comparison" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#architecture" class="nav-link">Architecture</a>
+                <a href="#use-cases" class="nav-link">Use Cases</a>
+                <a href="#pros-cons" class="nav-link">Pros &amp; Cons</a>
+                <a href="#decision-matrix" class="nav-link">Decision Tool</a>
+                <a href="#technical" class="nav-link">Technical</a>
+                <a href="#resources" class="nav-link">Resources</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="overview">
+        <div class="container">
+            <h1 class="hero-title">AWS Nova Web Grounding vs Azure Grounding Search</h1>
+            <p class="hero-subtitle">Complete Comparison 2025</p>
+            <p class="hero-description">
+                An in-depth comparison of AWS's latest Nova Web Grounding and Microsoft Azure's Grounding with Bing Search.
+                Discover which service best fits your needs with our interactive comparison tool.
+            </p>
+            <div class="hero-actions">
+                <a href="#decision-matrix" class="btn btn--primary">Find Best Solution</a>
+                <a href="#comparison" class="btn btn--outline">View Comparison</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Comparison Cards -->
+    <section class="quick-comparison">
+        <div class="container">
+            <h2 class="section-title">Quick Comparison</h2>
+            <div class="quick-cards">
+                <div class="quick-card aws-card">
+                    <div class="quick-card-header">
+                        <h3>AWS Nova Web Grounding</h3>
+                        <span class="badge badge-aws">Amazon Bedrock</span>
+                    </div>
+                    <ul class="quick-list">
+                        <li><strong>Launch:</strong> October 2025 (GA)</li>
+                        <li><strong>Pricing:</strong> Token-based (~$2.50-12.50/1K queries)</li>
+                        <li><strong>Setup:</strong> Simple API call</li>
+                        <li><strong>Best For:</strong> Cost-effective, quick implementation</li>
+                    </ul>
+                    <div class="quick-highlights">
+                        <div class="highlight highlight-pro">✓ Low cost</div>
+                        <div class="highlight highlight-pro">✓ Easy setup</div>
+                        <div class="highlight highlight-con">✗ Nova models only</div>
+                    </div>
+                </div>
+                <div class="quick-card azure-card">
+                    <div class="quick-card-header">
+                        <h3>Azure Grounding Search</h3>
+                        <span class="badge badge-azure">AI Foundry</span>
+                    </div>
+                    <ul class="quick-list">
+                        <li><strong>Launch:</strong> December 2024 (Preview)</li>
+                        <li><strong>Pricing:</strong> $35/1K transactions + model costs</li>
+                        <li><strong>Setup:</strong> Complex (AI Foundry + Agent)</li>
+                        <li><strong>Best For:</strong> Enterprise, custom domains</li>
+                    </ul>
+                    <div class="quick-highlights">
+                        <div class="highlight highlight-pro">✓ Custom domains</div>
+                        <div class="highlight highlight-pro">✓ Advanced filters</div>
+                        <div class="highlight highlight-con">✗ Higher cost</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Comparison Table -->
+    <section class="section" id="comparison">
+        <div class="container">
+            <h2 class="section-title">Detailed Feature Comparison</h2>
+            <div class="comparison-controls">
+                <button class="btn btn--sm btn--secondary" id="toggleAdvantages">Toggle Advantages Highlight</button>
+                <input type="text" class="form-control search-input" id="featureSearch" placeholder="Search features...">
+            </div>
+            <div class="table-wrapper">
+                <table class="comparison-table" id="comparisonTable">
+                    <thead>
+                        <tr>
+                            <th class="sortable" data-sort="feature">Feature</th>
+                            <th class="sortable" data-sort="aws">AWS Nova Web Grounding</th>
+                            <th class="sortable" data-sort="azure">Azure Grounding Search</th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparisonBody">
+                        <!-- Populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Comparison -->
+    <section class="section section-alt" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Comparison</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card pricing-aws">
+                    <h3>AWS Nova Web Grounding</h3>
+                    <div class="pricing-model">Token-based Pricing</div>
+                    <div class="pricing-amount">
+                        <span class="currency">~$</span>
+                        <span class="price">2.50-12.50</span>
+                        <span class="unit">per 1K queries</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>$0.0025 per 1K input tokens</li>
+                        <li>$0.0125 per 1K output tokens</li>
+                        <li>Web grounding overhead included</li>
+                        <li>No separate transaction fees</li>
+                        <li>Cost varies by prompt/response length</li>
+                    </ul>
+                </div>
+                <div class="pricing-card pricing-azure">
+                    <h3>Azure Grounding Search</h3>
+                    <div class="pricing-model">Transaction-based Pricing</div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price">35</span>
+                        <span class="unit">per 1K transactions</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>$35 per 1,000 transactions (fixed)</li>
+                        <li>Plus separate Azure OpenAI model costs</li>
+                        <li>Rate limits: 150 TPS</li>
+                        <li>1M transactions/day limit</li>
+                        <li>Custom Search available</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Cost Calculator -->
+            <div class="calculator-section">
+                <h3>Cost Calculator</h3>
+                <div class="calculator">
+                    <div class="calculator-input">
+                        <label for="monthlyQueries" class="form-label">Monthly Query Volume</label>
+                        <input type="number" id="monthlyQueries" class="form-control" value="10000" min="0" step="1000">
+                    </div>
+                    <div class="calculator-results">
+                        <div class="calc-result calc-aws">
+                            <div class="calc-label">AWS Nova (Estimated)</div>
+                            <div class="calc-value" id="awsCost">$25 - $125</div>
+                        </div>
+                        <div class="calc-result calc-azure">
+                            <div class="calc-label">Azure Grounding</div>
+                            <div class="calc-value" id="azureCost">$350</div>
+                        </div>
+                        <div class="calc-savings">
+                            <div class="calc-label">Potential Savings with AWS</div>
+                            <div class="calc-value" id="savings">$225 - $325/month</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture & Implementation -->
+    <section class="section" id="architecture">
+        <div class="container">
+            <h2 class="section-title">Architecture &amp; Implementation</h2>
+            <div class="architecture-grid">
+                <div class="architecture-card">
+                    <h3>AWS Nova Web Grounding Architecture</h3>
+                    <div class="architecture-diagram">
+                        <div class="arch-box">Application</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box arch-primary">Amazon Bedrock API</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box">Nova Premier Model + Web Grounding Tool</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box">Response with Citations</div>
+                    </div>
+                    <div class="implementation-steps">
+                        <h4>Implementation Steps:</h4>
+                        <ol>
+                            <li>Configure AWS IAM credentials</li>
+                            <li>Enable nova_grounding tool in API call</li>
+                            <li>Make Bedrock Converse API request</li>
+                            <li>Receive response with citations</li>
+                        </ol>
+                        <div class="complexity-badge">Complexity: <strong>Low</strong></div>
+                    </div>
+                </div>
+                <div class="architecture-card">
+                    <h3>Azure Grounding Search Architecture</h3>
+                    <div class="architecture-diagram">
+                        <div class="arch-box">Application</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box arch-primary">Azure AI Foundry Project</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box">Agent Service</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box">Bing Search/Custom Search + Azure OpenAI</div>
+                        <div class="arch-arrow">↓</div>
+                        <div class="arch-box">Processed Response</div>
+                    </div>
+                    <div class="implementation-steps">
+                        <h4>Implementation Steps:</h4>
+                        <ol>
+                            <li>Create Azure AI Foundry project</li>
+                            <li>Create Grounding resource</li>
+                            <li>Set up Agent with connections</li>
+                            <li>Configure Entra ID authentication</li>
+                            <li>Make agent API calls</li>
+                        </ol>
+                        <div class="complexity-badge complexity-high">Complexity: <strong>High</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="section section-alt" id="use-cases">
+        <div class="container">
+            <h2 class="section-title">Use Cases</h2>
+            <div class="use-case-filters">
+                <label>Filter by Complexity:</label>
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Low">Low</button>
+                <button class="filter-btn" data-filter="Medium">Medium</button>
+                <button class="filter-btn" data-filter="High">High</button>
+            </div>
+            <div class="use-cases-grid" id="useCasesGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Pros & Cons -->
+    <section class="section" id="pros-cons">
+        <div class="container">
+            <h2 class="section-title">Pros &amp; Cons Comparison</h2>
+            <div class="pros-cons-toggle">
+                <button class="toggle-btn active" data-platform="aws">AWS Nova</button>
+                <button class="toggle-btn" data-platform="azure">Azure Grounding</button>
+            </div>
+            <div class="pros-cons-content">
+                <div class="pros-cons-grid" id="prosConsGrid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decision Matrix -->
+    <section class="section section-alt" id="decision-matrix">
+        <div class="container">
+            <h2 class="section-title">Decision Matrix Tool</h2>
+            <p class="section-description">Answer these questions to get a personalized recommendation</p>
+            <div class="decision-form" id="decisionForm">
+                <!-- Populated by JavaScript -->
+            </div>
+            <div class="decision-result" id="decisionResult">
+                <!-- Result shown here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Deep Dive -->
+    <section class="section" id="technical">
+        <div class="container">
+            <h2 class="section-title">Technical Deep Dive</h2>
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="auth">Authentication &amp; Security</button>
+                    <button class="tab-btn" data-tab="performance">Performance &amp; Latency</button>
+                    <button class="tab-btn" data-tab="regional">Regional Availability</button>
+                    <button class="tab-btn" data-tab="limitations">Limitations</button>
+                    <button class="tab-btn" data-tab="integration">Integration</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab-auth">
+                        <div class="tech-comparison">
+                            <div class="tech-item">
+                                <h4>AWS Nova</h4>
+                                <p>AWS IAM roles, API keys, Bedrock runtime client authentication. Full AWS compliance boundary with VPC endpoints support.</p>
+                            </div>
+                            <div class="tech-item">
+                                <h4>Azure Grounding</h4>
+                                <p>Azure Entra ID (formerly Azure AD), DefaultAzureCredential, API keys. Note: Data transferred outside Azure compliance boundary to Bing service.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-performance">
+                        <div class="tech-comparison">
+                            <div class="tech-item">
+                                <h4>AWS Nova</h4>
+                                <p>Low latency with direct Bedrock integration. Automatic grounding decision. Optimized for quick responses.</p>
+                            </div>
+                            <div class="tech-item">
+                                <h4>Azure Grounding</h4>
+                                <p>Higher latency due to multi-step agent processing. Slower response times reported in preview. Complex orchestration adds overhead.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-regional">
+                        <div class="tech-comparison">
+                            <div class="tech-item">
+                                <h4>AWS Nova</h4>
+                                <p>Available in US East (N. Virginia), US East (Ohio), US West (Oregon) with cross-region inference. Limited to 3 US regions currently.</p>
+                            </div>
+                            <div class="tech-item">
+                                <h4>Azure Grounding</h4>
+                                <p>Global availability wherever Azure AI Foundry is available. Wider geographic distribution.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-limitations">
+                        <div class="tech-comparison">
+                            <div class="tech-item">
+                                <h4>AWS Nova Limitations</h4>
+                                <ul>
+                                    <li>Nova models only (Premier initially)</li>
+                                    <li>Limited to 3 US regions</li>
+                                    <li>No custom domain configuration</li>
+                                    <li>Limited search parameter control</li>
+                                    <li>Public web search only</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4>Azure Grounding Limitations</h4>
+                                <ul>
+                                    <li>Preview features with authentication issues</li>
+                                    <li>Complex setup requirements</li>
+                                    <li>High transaction costs</li>
+                                    <li>No raw search results access</li>
+                                    <li>No image search capability</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-integration">
+                        <div class="tech-comparison">
+                            <div class="tech-item">
+                                <h4>AWS Nova Integration</h4>
+                                <p>Direct API access via Bedrock Converse API. Simple tool configuration. Turnkey RAG solution with automatic retrieval.</p>
+                            </div>
+                            <div class="tech-item">
+                                <h4>Azure Grounding Integration</h4>
+                                <p>Requires Azure AI Foundry project and agent setup. Agent-based with Bing search integration. No direct API access to raw results.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Migration Considerations -->
+    <section class="section section-alt" id="migration">
+        <div class="container">
+            <h2 class="section-title">Migration Considerations</h2>
+            <div class="migration-alert">
+                <strong>⚠️ Important:</strong> Bing Search APIs are being retired on August 11, 2025
+            </div>
+            <div class="migration-content">
+                <div class="migration-card">
+                    <h3>From Bing Search APIs</h3>
+                    <div class="migration-info">
+                        <p><strong>Deadline:</strong> August 11, 2025</p>
+                        <p><strong>Microsoft Recommended Path:</strong> Azure Grounding with Bing Search</p>
+                    </div>
+                    <h4>Challenges:</h4>
+                    <ul>
+                        <li>No direct API access to raw search results</li>
+                        <li>Requires full Azure AI Foundry setup</li>
+                        <li>Cost increase of 133% to 483% depending on previous tier</li>
+                        <li>Different response format and structure</li>
+                        <li>Authentication model change to Entra ID</li>
+                    </ul>
+                    <h4>Alternatives to Consider:</h4>
+                    <ul>
+                        <li><strong>Azure Grounding:</strong> Microsoft's official path with enterprise features</li>
+                        <li><strong>AWS Nova:</strong> If willing to switch clouds, lower cost and simpler</li>
+                        <li><strong>Third-party APIs:</strong> Google Serper, SerpAPI, Tavily as alternatives</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section class="section" id="resources">
+        <div class="container">
+            <h2 class="section-title">Resources &amp; Documentation</h2>
+            <div class="resources-grid">
+                <div class="resource-category">
+                    <h3>AWS Documentation</h3>
+                    <div class="resource-cards">
+                        <a href="https://aws.amazon.com/blogs/aws/build-more-accurate-ai-applications-with-amazon-nova-web-grounding/" target="_blank" class="resource-card">
+                            <div class="resource-type">Blog Post</div>
+                            <div class="resource-title">Amazon Nova Web Grounding Blog</div>
+                            <div class="resource-desc">Official AWS announcement and overview</div>
+                        </a>
+                        <a href="https://docs.aws.amazon.com/nova/latest/userguide/" target="_blank" class="resource-card">
+                            <div class="resource-type">Documentation</div>
+                            <div class="resource-title">Amazon Nova User Guide</div>
+                            <div class="resource-desc">Complete technical documentation</div>
+                        </a>
+                        <a href="https://aws.amazon.com/bedrock/pricing/" target="_blank" class="resource-card">
+                            <div class="resource-type">Pricing</div>
+                            <div class="resource-title">Amazon Bedrock Pricing</div>
+                            <div class="resource-desc">Detailed pricing information</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="resource-category">
+                    <h3>Azure Documentation</h3>
+                    <div class="resource-cards">
+                        <a href="https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/bing-grounding" target="_blank" class="resource-card">
+                            <div class="resource-type">Documentation</div>
+                            <div class="resource-title">Grounding with Bing Search</div>
+                            <div class="resource-desc">Official Azure implementation guide</div>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/bing-custom-search" target="_blank" class="resource-card">
+                            <div class="resource-type">Documentation</div>
+                            <div class="resource-title">Grounding with Bing Custom Search</div>
+                            <div class="resource-desc">Custom domain search configuration</div>
+                        </a>
+                        <a href="https://www.microsoft.com/en-us/bing/apis/grounding-pricing" target="_blank" class="resource-card">
+                            <div class="resource-type">Pricing</div>
+                            <div class="resource-title">Grounding Pricing</div>
+                            <div class="resource-desc">Transaction-based pricing details</div>
+                        </a>
+                        <a href="https://learn.microsoft.com/en-us/lifecycle/announcements/bing-search-api-retirement" target="_blank" class="resource-card">
+                            <div class="resource-type">Migration Guide</div>
+                            <div class="resource-title">Bing Search API Retirement</div>
+                            <div class="resource-desc">Migration timeline and guidance</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Which service is more cost-effective?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>AWS Nova Web Grounding is significantly more cost-effective, with costs estimated at $2.50-$12.50 per 1,000 queries compared to Azure's flat $35 per 1,000 transactions (plus separate model costs).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I search custom domains with AWS Nova?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, AWS Nova Web Grounding only supports public web search. If you need custom domain search, Azure Grounding with Bing Custom Search is your only option between these two services.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Which is easier to implement?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>AWS Nova is much simpler - just enable the nova_grounding tool in your Bedrock API call. Azure requires setting up AI Foundry project, creating grounding resources, and configuring agents.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What models are supported?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>AWS Nova Web Grounding currently works only with Nova models (starting with Nova Premier). Azure Grounding works with all Azure OpenAI models including GPT-4, GPT-4o, and others.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What about regional availability?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Azure has global availability wherever Azure AI Foundry is available. AWS Nova is currently limited to 3 US regions: US East (N. Virginia), US East (Ohio), and US West (Oregon), with cross-region inference support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About This Comparison</h4>
+                    <p>Last updated: November 2025. Data sourced from official AWS and Azure documentation.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#overview">Overview</a>
+                    <a href="#comparison">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#decision-matrix">Decision Tool</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Share</h4>
+                    <button class="btn btn--sm btn--secondary" id="shareBtn">Share This Comparison</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AWS vs Azure Grounding Comparison. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

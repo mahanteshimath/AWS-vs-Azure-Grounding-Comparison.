@@ -1,0 +1,11 @@
+Platform,Use Case,Description,Implementation Complexity,Best For,Example
+AWS Nova Web Grounding,Real-time Knowledge Chatbot,"Chat assistant providing current information about products, services, or events",Low,"Customer service, information retrieval",Q&A bot answering current AWS region availability
+AWS Nova Web Grounding,Content Generation with Fact-Checking,"Generate articles, reports with automatic web research and citations",Low,"Content creation, marketing, research",Blog writer that researches and cites current trends
+AWS Nova Web Grounding,Travel Information Assistant,"Provide up-to-date travel details, destinations, accommodations",Low,"Travel apps, booking platforms",Travel bot with current hotel availability and pricing
+AWS Nova Web Grounding,Research Assistant,Analyze and synthesize information from multiple web sources,Medium,"Academic research, market analysis",Research tool summarizing latest AI papers and trends
+AWS Nova Web Grounding,Document Analysis with Web Context,Analyze documents and enrich with current web information,Medium,Enterprise document processing,Contract analyzer verifying current regulations
+Azure Grounding with Bing Search,Enterprise AI Agent with Domain-Specific Search,AI agents searching specific corporate domains or industry websites,High,"Enterprise applications, compliance-focused search",HR agent searching company policies and industry regulations
+Azure Grounding with Bing Search,Multi-turn Conversational Assistant,Complex agents maintaining context with web grounding,High,"Customer support, virtual assistants",Support agent tracking issues with real-time documentation
+Azure Grounding with Bing Search,Market Intelligence Dashboard,"Monitor specific competitors, industries with custom search",High,"Business intelligence, competitive analysis",Dashboard tracking competitor announcements from select sites
+Azure Grounding with Bing Search,Localized News and Events Agent,Agents with market/language specific search configurations,Medium,"Regional applications, multilingual support",News agent providing region-specific updates in local language
+Azure Grounding with Bing Search,Compliance and Regulatory Monitor,Track regulatory changes from government and industry sites,High,"Legal, compliance, risk management","Compliance bot monitoring FDA, SEC websites for updates"

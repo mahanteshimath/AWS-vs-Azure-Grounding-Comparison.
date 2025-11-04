@@ -1,0 +1,21 @@
+Feature,AWS Nova Web Grounding,Azure Grounding with Bing Search
+Launch Date,October 2025 (GA),December 2024/January 2025 (Preview)
+Service Name,Web Grounding,Grounding with Bing Search / Custom Search
+Platform Integration,Amazon Bedrock,Azure AI Foundry Agent Service
+Model Support,Nova Premier (other Nova models coming soon),"All Azure OpenAI models (GPT-4, GPT-4o, etc.)"
+Pricing Model,Pay per token usage,Pay per transaction
+Cost per 1000 transactions,Included in model token pricing,$35 per 1000 transactions
+Regional Availability,"US East (N. Virginia), US East (Ohio), US West (Oregon) + cross-region inference",Global (where Azure AI Foundry is available)
+Authentication Method,AWS IAM / API Keys,Azure Entra ID / API Key
+Response Format,"Integrated with model responses, citations included","Processed through LLM, no raw search results"
+Citation Support,Yes - includes source citations with URLs,Yes - includes citations with links to sources
+Custom Domain Configuration,Not available (public web only),Yes - via Grounding with Bing Custom Search
+Real-time Web Access,Yes - via Bedrock tool use API,Yes - via Azure AI Agents
+Direct API Access,Via Bedrock Converse API,No - must go through Azure AI Agent Service
+RAG Implementation,Turnkey RAG solution with automatic retrieval,Agent-based with Bing search integration
+Language Support,200+ languages (via Nova models),"Configurable (market, language, freshness)"
+Market/Freshness Filters,Limited control (automatic),"Yes - market, language, freshness (7d, etc.)"
+Rate Limits,Standard Bedrock API limits,"150 TPS, 1M transactions/day"
+Integration Complexity,Low - simple tool configuration,"High - requires Azure AI Foundry project, agent setup"
+Setup Requirements,Enable nova_grounding tool in Bedrock API,"Create Grounding resource, AI Foundry project, agent, connection"
+Use Case Focus,"General AI apps requiring current information, chatbots, content generation","Enterprise AI agents, conversational AI, custom domain search"

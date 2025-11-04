@@ -1,0 +1,34 @@
+Aspect,AWS Nova Web Grounding,Azure Grounding with Bing Search
+,,
+ADVANTAGES,,
+Advantage 1,Cost-effective - included in token pricing,Custom domain search capability (Custom Search)
+Advantage 2,Simple setup - just enable tool in API call,Market and language configuration
+Advantage 3,Direct API access via Bedrock,"Freshness filters (7d, etc.)"
+Advantage 4,Automatic decision on when to use grounding,Works with all Azure OpenAI models
+Advantage 5,Low latency integration,Global availability
+Advantage 6,No separate agent infrastructure needed,Advanced agent orchestration
+Advantage 7,Supports 200+ languages via Nova models,Fine-grained search control
+Advantage 8,Citations automatically included,Enterprise-grade security
+Advantage 9,Turnkey RAG solution,Deep Microsoft ecosystem integration
+Advantage 10,,Standard/Basic agent options
+,,
+DISADVANTAGES,,
+Disadvantage 1,Limited to Nova models only (starting with Premier),Expensive - $35 per 1000 transactions
+Disadvantage 2,No custom domain configuration,Complex setup requiring multiple resources
+Disadvantage 3,Public web search only,No direct access to raw search results
+Disadvantage 4,Limited regional availability (3 US regions),Higher latency due to agent processing
+Disadvantage 5,No control over search parameters,Requires Azure AI Foundry project
+Disadvantage 6,Recently launched (limited production experience),Steep learning curve
+Disadvantage 7,Fewer customization options,Authentication issues reported in preview
+Disadvantage 8,No market/freshness filters,Slower response times
+Disadvantage 9,,No image search capability
+Disadvantage 10,,Bing Search API shutdown forcing migration
+,,
+BEST SUITED FOR,,
+Use Case 1,Quick prototyping,Enterprise applications
+Use Case 2,Cost-sensitive applications,Custom domain search requirements
+Use Case 3,General web search needs,Multi-turn conversational agents
+Use Case 4,Simple chatbot implementations,Microsoft ecosystem users
+Use Case 5,AWS-native applications,Compliance-focused applications
+Use Case 6,Applications requiring low latency,Regional/localized search needs
+Use Case 7,,Complex agent workflows
